@@ -1,4 +1,4 @@
-import { Text } from "@chakra-ui/react";
+import { Link, Text } from "@chakra-ui/react";
 
 export const DemoNoticeFooter = () => {
   return (
@@ -17,7 +17,11 @@ export const DemoNoticeFooter = () => {
       fontWeight="semibold"
       textAlign="center"
       boxShadow="0 -1px 8px rgba(0, 0, 0, 0.12)">
-      Esta es una version demo de Unexo. Los datos, usuarios, aportes e interacciones son simulados.
+      Esta es una version demo de Unexo. Los datos, usuarios, aportes e interacciones son simulados. Hecho por{" "}
+      <Link href="https://www.linkedin.com/in/ferz7e/" target="_blank" rel="noopener noreferrer" color="black" textDecoration="underline">
+        ferz7e
+      </Link>
+      .
     </Text>
   );
 };

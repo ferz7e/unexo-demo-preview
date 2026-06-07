@@ -14,7 +14,7 @@ export const Layout = () => {
   const { user } = useAuth();
 
   return (
-    <Grid templateRows=" auto 1fr auto" minH="100dvh" w="100%" pb="9">
+    <Grid templateRows=" auto 1fr auto" minH="100dvh" w="100%" pb={{ base: "14", md: "9" }}>
       {/* toaster general */}
       <Toaster />
 

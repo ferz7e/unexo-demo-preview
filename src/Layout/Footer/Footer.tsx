@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Button, Flex, Text, Image, Box } from "@chakra-ui/react";
+import { Button, Flex, Text, Image, Box, Link as ChakraLink } from "@chakra-ui/react";
 
 /**
  * Footer principal de la aplicación.
@@ -11,6 +11,7 @@ export const Footer = () => {
   const SOCIAL_LINKS = {
     instagram: "https://unexo.demo/instagram",
     advertising: "mailto:contacto@unexo.demo?subject=Publicidad%20demo%20Unexo",
+    creator: "https://www.linkedin.com/in/ferz7e/",
   };
 
   return (
@@ -75,7 +76,13 @@ export const Footer = () => {
               </Text>
             </Link>
           </Flex>
-          <Text color="gray.500">© {new Date().getFullYear()} Unexo. Todos los derechos reservados.</Text>
+          <Text color="gray.500">
+            © {new Date().getFullYear()} Unexo. Todos los derechos reservados. Hecho por{" "}
+            <ChakraLink href={SOCIAL_LINKS.creator} target="_blank" rel="noopener noreferrer" color="blue.500">
+              ferz7e
+            </ChakraLink>
+            .
+          </Text>
         </Flex>
       </Flex>
     </Box>
